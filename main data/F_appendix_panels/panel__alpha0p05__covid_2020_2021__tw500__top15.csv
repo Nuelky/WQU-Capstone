@@ -1,0 +1,2 @@
+model_label,var_col,alpha,regime,train_window,dist_label,n,violations,expected_violations,excess_violations,hit_rate,kupiec_p,ind_p,cc_p,avg_quantile_loss,kupiec_pass,ind_pass,cc_pass,passes_all
+hs,hs_var_95_tw250,0.05,covid_2020_2021,500,NA,338,22,16.900000000000002,5.099999999999998,0.0650887573964497,0.22291540227282058,0.21395407201807704,0.2198113690511464,0.001165861531326144,1,1,1,1
